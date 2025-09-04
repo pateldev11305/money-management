@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/money-management/static/css/main.235baa31.css",
+    "main.js": "/money-management/static/js/main.e932aa2f.js",
+    "static/css/822.624e8c4c.chunk.css": "/money-management/static/css/822.624e8c4c.chunk.css",
+    "static/js/822.f27db435.chunk.js": "/money-management/static/js/822.f27db435.chunk.js",
+    "static/css/307.5c5cbec7.chunk.css": "/money-management/static/css/307.5c5cbec7.chunk.css",
+    "static/js/307.a7e96483.chunk.js": "/money-management/static/js/307.a7e96483.chunk.js",
+    "static/css/277.baeb7f46.chunk.css": "/money-management/static/css/277.baeb7f46.chunk.css",
+    "static/js/277.9aab2933.chunk.js": "/money-management/static/js/277.9aab2933.chunk.js",
+    "static/css/891.7af9e6d3.chunk.css": "/money-management/static/css/891.7af9e6d3.chunk.css",
+    "static/js/891.784517fa.chunk.js": "/money-management/static/js/891.784517fa.chunk.js",
+    "static/media/favicon.png": "/money-management/static/media/favicon.98a970501251db190dea.png",
+    "index.html": "/money-management/index.html",
+    "main.235baa31.css.map": "/money-management/static/css/main.235baa31.css.map",
+    "main.e932aa2f.js.map": "/money-management/static/js/main.e932aa2f.js.map",
+    "822.624e8c4c.chunk.css.map": "/money-management/static/css/822.624e8c4c.chunk.css.map",
+    "822.f27db435.chunk.js.map": "/money-management/static/js/822.f27db435.chunk.js.map",
+    "307.5c5cbec7.chunk.css.map": "/money-management/static/css/307.5c5cbec7.chunk.css.map",
+    "307.a7e96483.chunk.js.map": "/money-management/static/js/307.a7e96483.chunk.js.map",
+    "277.baeb7f46.chunk.css.map": "/money-management/static/css/277.baeb7f46.chunk.css.map",
+    "277.9aab2933.chunk.js.map": "/money-management/static/js/277.9aab2933.chunk.js.map",
+    "891.7af9e6d3.chunk.css.map": "/money-management/static/css/891.7af9e6d3.chunk.css.map",
+    "891.784517fa.chunk.js.map": "/money-management/static/js/891.784517fa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.235baa31.css",
+    "static/js/main.e932aa2f.js"
+  ]
+}
