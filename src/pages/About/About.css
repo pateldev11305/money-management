@@ -1,0 +1,106 @@
+.about-page {
+  padding-bottom: 3rem;
+}
+
+.about-header {
+  padding: 3rem 0;
+}
+
+.about-content {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+.about-image-placeholder,
+.goals-image-placeholder {
+  background-color: #e9ecef;
+  height: 100%;
+  min-height: 300px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-text {
+  color: #6c757d;
+  font-style: italic;
+}
+
+.values-section {
+  padding: 3rem 0;
+}
+
+.value-card {
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  background-color: rgba(76, 175, 80, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.value-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.goals-section {
+  padding: 3rem 0;
+}
+
+.goals-content {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+.goals-list {
+  padding-left: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.goals-list li {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.disclaimer-section {
+  padding: 1rem 0 3rem;
+}
+
+.disclaimer-box {
+  background-color: rgba(255, 193, 7, 0.1);
+  border-left: 4px solid #ffc107;
+  padding: 1.5rem;
+  border-radius: 0 8px 8px 0;
+}
+
+.disclaimer-box h5 {
+  color: #856404;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 992px) {
+  .about-content,
+  .goals-content {
+    margin-bottom: 2rem;
+  }
+  
+  .about-image-placeholder,
+  .goals-image-placeholder {
+    min-height: 250px;
+  }
+}
